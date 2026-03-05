@@ -1,0 +1,85 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f4f6fb;
+  margin:0;
+  padding:0;
+}
+
+.container{
+  max-width:800px;
+  margin:auto;
+  padding:20px;
+}
+
+h1{
+  text-align:center;
+  color:#333;
+}
+
+form{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+input{
+  flex:1;
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+button{
+  padding:8px 12px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.addBtn{
+  background:#4CAF50;
+  color:white;
+}
+
+.card{
+  background:white;
+  border-radius:8px;
+  padding:15px;
+  margin-bottom:12px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3{
+  margin:0;
+}
+
+.actions{
+  margin-top:10px;
+  display:flex;
+  gap:8px;
+}
+
+.present{
+  background:#4CAF50;
+  color:white;
+}
+
+.absent{
+  background:#f44336;
+  color:white;
+}
+
+.delete{
+  background:#333;
+  color:white;
+}
+
+.toggle{
+  background:#2196F3;
+  color:white;
+}
+
+.status{
+  margin-top:5px;
+  font-weight:bold;
+}
